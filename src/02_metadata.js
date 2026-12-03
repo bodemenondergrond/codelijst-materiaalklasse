@@ -1,13 +1,20 @@
-import { create_metadata } from '@milieuinfo/maven-metadata-generator-npm';
+import { create_metadata, create_odcs } from '@milieuinfo/maven-metadata-generator-npm';
 import {
     metadataSource,
     metadataOptions,
     datasetOptions,
-    catalogOptions
+    catalogOptions,
+    odcsSource,
+    odcsOptions
 } from './utils/variables.js';
 
-create_metadata(
+await create_metadata(
     metadataSource,
     metadataOptions,
     datasetOptions,
-    catalogOptions)
+    catalogOptions);
+
+await create_odcs(
+    odcsSource,
+    metadataOptions,
+    odcsOptions);

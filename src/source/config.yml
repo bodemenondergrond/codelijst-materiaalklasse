@@ -20,7 +20,8 @@ skos:
 
 source:
   path: ./source/
-  codelijst_csv: codelijst-source.csv
+  codelijst_csv:
+    - codelijst-source.csv
   context: context.json
 dcat:
   temp_path:
@@ -59,7 +60,7 @@ metadata :
     supportedLanguage: http://www.w3.org/ns/sparql-service-description#SPARQL10Query
   all :
     accessURL : https://github.com/bodemenondergrond/codelijst-materiaalklasse.git
-    contact : https://data.omgeving.vlaanderen.be/id/vcard/helpdesk
+    contactPoint : https://data.omgeving.vlaanderen.be/id/vcard/helpdesk
     license : http://data.vlaanderen.be/id/licentie/modellicentie-gratis-hergebruik/v1.0
     publisher : http://data.vlaanderen.be/id/organisatie/OVO003323
     rightsHolder :  http://data.vlaanderen.be/id/organisatie/OVO003749
@@ -78,15 +79,15 @@ metadata :
   catalog :
     title: "Catalogus van datasets van codelijsten."
     description: "Catalogus van datasets van codelijsten die onder het domein data.bodemenondergrond.vlaanderen.be gepubliceerd worden."
-    id : https://data.bodemenondergrond.vlaanderen.be/id/catalog/codelijst
+    uri : https://data.bodemenondergrond.vlaanderen.be/id/catalog/codelijst
     type: http://www.w3.org/ns/dcat#Catalog
   dataset :
-    title: "Dataset van de codelijst van bodezm en odergrond."
+    provenance:
+      label: "Deze codelijst beschrijft de materiaalklasses"
+    title: "Dataset van de codelijst van bodem en ondergrond."
     description: "Deze dataset bevat de codelijst van dragers voor het Chemische Stoffen en Omgevingsparameters-Register (CSOR) van de Vlaamse overheid, Departement Omgeving. Een drager beschrijft het medium waarin het kenmerk geobserveerd wordt. De codelijst bevat 11 dragers gepubliceerd als SKOS concept scheme via Linked Data."
     temporal : https://data.omgeving.vlaanderen.be/id/periodoftime/dataset_omg
     type : http://www.w3.org/ns/dcat#Dataset
-    provenance:
-      label: "Deze codelijst beschrijft de materiaalklasses"
   distribution :
     parquet:
       title: "Codelijst van materiaalklasse, geserialiseerd als parquet-formaat."
