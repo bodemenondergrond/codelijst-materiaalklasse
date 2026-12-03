@@ -133,9 +133,10 @@ pipeline {
                 rocketchat.notifyAuthor([
                     message: "build van LD codelijst ${env.CODELIJST} op `${env.BRANCH_NAME}` is terug groen: ${env.BUILD_URL}"])
             }
-        }        always {
+        }
+        always {
             script {
-                pipelineSummary()
+                pipelineSummary([])
             }
         }
     }
