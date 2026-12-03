@@ -137,7 +137,7 @@ pipeline {
         }
         always {
             script {
-                pipelineSummary([])
+                pipelineSummary()
             }
         }
     }
