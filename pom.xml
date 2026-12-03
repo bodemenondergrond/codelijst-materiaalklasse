@@ -14,7 +14,7 @@
     <packaging>jar</packaging>
     <name>codelijst-materiaalklasse</name>
     <properties>
-        <frontend-maven-plugin.version>1.15.1</frontend-maven-plugin.version>
+        <frontend-maven-plugin.version>2.0.2</frontend-maven-plugin.version>
         <node.version>v26.10.0</node.version>
         <pnpm.version>9.15.9</pnpm.version>
     </properties>
@@ -157,6 +157,9 @@
                         <goals>
                             <goal>pnpm</goal>
                         </goals>
+                        <configuration>
+                          <arguments>install --frozen-lockfile</arguments>
+                        </configuration>                        
                     </execution>
                     <execution>
                         <id>create skos</id>
