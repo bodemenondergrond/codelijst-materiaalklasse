@@ -123,7 +123,7 @@ pipeline {
         failure {
             script {
                 rocketchat.notifyAuthor([
-                        message       : "build van LD codelijst ${env.CODELIJST} op `${env.BRANCH_NAME}` is gefaald: ${env.BUILD_URL}",
+                        message       : "build van LD codelijst ${env.CODELIJST} is gefaald",
                         includeSummary: true
                 ])
             }
@@ -131,7 +131,7 @@ pipeline {
         fixed {
             script {
                 rocketchat.notifyAuthor([
-                    message: "build van LD codelijst ${env.CODELIJST} op `${env.BRANCH_NAME}` is terug groen: ${env.BUILD_URL}"])
+                    message: "build van LD codelijst ${env.CODELIJST} is terug groen])
             }
         }
         always {
