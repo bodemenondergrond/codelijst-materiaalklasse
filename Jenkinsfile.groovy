@@ -131,7 +131,8 @@ pipeline {
         fixed {
             script {
                 rocketchat.notifyAuthor([
-                    message: "build van LD codelijst ${env.CODELIJST} is terug groen")
+                    message: "build van LD codelijst ${env.CODELIJST} is terug groen"
+                ])
             }
         }
         always {
