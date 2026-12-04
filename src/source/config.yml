@@ -115,7 +115,7 @@ metadata :
       type: http://www.w3.org/ns/dcat#Distribution
     json:
       title: "Codelijst van materiaalklasse, geserialiseerd als json-formaat."
-      description: "Codelijst van dragers voor het CSOR, geserialiseerd als json bestand."
+      description: "Codelijst van materiaalklasse, geserialiseerd als json bestand."
       mediaType: https://www.iana.org/assignments/media-types/application/json
       format: http://publications.europa.eu/resource/authority/file-type/JSON
       type: http://www.w3.org/ns/dcat#Distribution
