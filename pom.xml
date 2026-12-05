@@ -15,7 +15,7 @@
     <name>codelijst-materiaalklasse</name>
     <properties>
         <frontend-maven-plugin.version>2.0.2</frontend-maven-plugin.version>
-        <node.version>v26.10.0</node.version>
+        <node.version>v26.12.1</node.version>
         <pnpm.version>9.15.9</pnpm.version>
     </properties>
     <scm>
